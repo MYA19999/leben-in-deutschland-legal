@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Das Leben in Deutschland auf Kurdisch — Legal &amp; Support</title>
+  <style>
+    :root { --bg:#F4F2EC; --card:#FFFFFF; --text:#15171A; --muted:#4E535E; --border:#DFDBD0; --accent:#1D437A; --gold:#A66E08; --gold-bg:#FCF4E1; }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg:#0E1014; --card:#161920; --text:#F2F1ED; --muted:#B7BCC7; --border:#282E3A; --accent:#6CA6FA; --gold:#E8B142; --gold-bg:#2A2212; }
+    }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--text); line-height:1.65; }
+    .bar { height:4px; display:flex; }
+    .bar span:nth-child(1){flex:1;background:#1A1C20}
+    .bar span:nth-child(2){flex:1;background:#C8322B}
+    .bar span:nth-child(3){flex:1;background:#DCA01E}
+    main { max-width:780px; margin:36px auto; padding:0 18px; }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:18px; padding:26px; margin-bottom:18px; }
+    h1 { margin:0 0 8px; font-size:26px; }
+    h2 { margin:0 0 10px; font-size:19px; color:var(--accent); }
+    p { margin:0 0 12px; color:var(--muted); }
+    .links { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:12px; margin-top:16px; }
+    a.btn { display:block; text-decoration:none; text-align:center; padding:14px 16px; border-radius:12px; background:var(--accent); color:#fff; font-weight:700; }
+    a.btn.alt { background:transparent; color:var(--accent); border:1.5px solid var(--accent); }
+    .notice { background:var(--gold-bg); border:1px solid var(--gold); border-radius:14px; padding:16px; }
+    .rtl { direction:rtl; text-align:right; }
+    footer { text-align:center; font-size:13px; color:var(--muted); margin:24px 0 40px; }
+  </style>
+</head>
+<body>
+  <div class="bar"><span></span><span></span><span></span></div>
+  <main>
+    <div class="card">
+      <h1>Das Leben in Deutschland auf Kurdisch</h1>
+      <p>Independent multilingual study application for the German citizenship test (<em>Einbürgerungstest / Leben in Deutschland</em>).</p>
+      <p class="rtl">بەرنامەیەکی سەربەخۆی فێرکاری بۆ تاقیکردنەوەی وڵاتینامەی ئەڵمانیا بە ٧ زمان.</p>
+      <div class="links">
+        <a class="btn" href="privacy-policy.html">Privacy Policy / سیاسەتی تایبەتمەندی</a>
+        <a class="btn alt" href="delete-account.html">Account Deletion / سڕینەوەی هەژمار</a>
+      </div>
+    </div>
+
+    <div class="card notice">
+      <h2>Government Non-Affiliation Disclaimer</h2>
+      <p>This application is an independent educational study tool developed by Mohammed Y Abdulrahman. It is <strong>not affiliated with, authorized by, endorsed by, or representing</strong> the Federal Office for Migration and Refugees (BAMF) or any German government entity.</p>
+      <p>Official public question catalog source: <a href="https://www.bamf.de/SharedDocs/Anlagen/DE/Integration/Einbuergerung/gesamtfragenkatalog-lebenindeutschland.html" rel="noopener">bamf.de</a></p>
+      <p class="rtl">ئەم بەرنامەیە سەر بە هیچ دامەزراوەیەکی حکومەتی ئەڵمانیا نییە و تەنها ئامرازێکی فێرکاریی سەربەخۆیە.</p>
+    </div>
+
+    <footer>
+      Developer: Mohammed Y Abdulrahman &middot; Package: <code>de.einbuergerung.kurdish</code>
+    </footer>
+  </main>
+</body>
+</html>
